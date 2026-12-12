@@ -105,11 +105,11 @@ The objective of this project was to develop a practical financial calculator wh
 
 ### 1. Loan Calculator Interface
 
-![EMI Calculator](./public/screenshots/image.png)
+![EMI Calculator](./screenshots/image.png)
 
 ### 2. EMI Calculation Results
 
-![EMI Results](./public/screenshots/result.png)
+![EMI Results](./screenshots/result.png)
 
 
 ## 👨‍💻 Author
